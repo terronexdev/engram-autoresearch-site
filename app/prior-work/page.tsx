@@ -15,11 +15,12 @@ export default function PriorWork() {
       <Nav />
       <main className="min-h-screen bg-black">
         <div className="mx-auto max-w-4xl px-6 py-16">
-          <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">Prior Work: Rounds 1&ndash;3</h1>
+          <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">We Spent 40 Hours Proving Ourselves Wrong</h1>
           <p className="text-gray-400 mb-8 text-lg">
             Before the code-mutation experiment, we tested Engram on hyperparameter float tuning.
-            Three rounds, 40 hours of GPU time, and an honest negative result that informed
-            the current experiment design.
+            Three rounds, 40 hours of GPU time, and an honest negative result. The search space
+            was too simple &mdash; but the failure taught us exactly where semantic memory
+            should shine.
           </p>
 
           {/* What We Tested */}
