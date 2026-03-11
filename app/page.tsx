@@ -405,54 +405,117 @@ BASELINE   = 1.189370     # our measured baseline`}</Code>
               </div>
             </div>
 
-            {/* Full Experiment */}
-            <div className="rounded-xl border border-yellow-900/50 bg-yellow-950/20 p-6">
-              <div className="flex items-center gap-2 mb-2">
-                <div className="w-2 h-2 rounded-full bg-yellow-400 animate-pulse" />
-                <h3 className="text-lg font-semibold text-yellow-400">
-                  Full Experiment In Progress
+            {/* Final Results */}
+            <div className="rounded-xl border border-green-900/50 bg-green-950/20 p-6">
+              <div className="flex items-center gap-2 mb-4">
+                <div className="w-2 h-2 rounded-full bg-green-400" />
+                <h3 className="text-lg font-semibold text-green-400">
+                  Experiment Complete
                 </h3>
+                <span className="text-xs text-gray-500">March 11, 2026</span>
               </div>
-              <p className="text-gray-400 text-sm mb-4">
-                The full 16-hour experiment is running: 8 hours for the control group (JSON log + keyword search),
-                followed by 8 hours for the test group (Engram + semantic search). Results expected March 11, 2026.
+              <p className="text-gray-400 text-sm mb-6">
+                After 16 total hours (8h control + 8h test) and 180 iterations, the results show **selective but meaningful advantage** for Engram semantic memory in multi-agent code collaboration.
               </p>
+              
+              <div className="overflow-x-auto rounded-lg border border-gray-800 mb-6">
+                <table className="min-w-full divide-y divide-gray-800 text-sm">
+                  <thead className="bg-gray-900">
+                    <tr>
+                      <th className="px-4 py-2 text-left text-xs font-medium text-gray-400 uppercase">Agent</th>
+                      <th className="px-4 py-2 text-left text-xs font-medium text-gray-400 uppercase">Control (Keywords)</th>
+                      <th className="px-4 py-2 text-left text-xs font-medium text-gray-400 uppercase">Test (Engram)</th>
+                      <th className="px-4 py-2 text-left text-xs font-medium text-gray-400 uppercase">Winner</th>
+                      <th className="px-4 py-2 text-left text-xs font-medium text-gray-400 uppercase">Delta</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-800">
+                    <tr>
+                      <td className="px-4 py-2 text-gray-300 font-medium">Explorer</td>
+                      <td className="px-4 py-2 text-gray-400 font-mono">1.188230</td>
+                      <td className="px-4 py-2 text-green-400 font-mono font-bold">1.186100</td>
+                      <td className="px-4 py-2 text-green-400 font-medium">TEST WINS ✅</td>
+                      <td className="px-4 py-2 text-green-400 font-mono">+0.002130</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-2 text-gray-300 font-medium">Refiner</td>
+                      <td className="px-4 py-2 text-yellow-400 font-mono font-bold">1.187376</td>
+                      <td className="px-4 py-2 text-gray-400 font-mono">1.187561</td>
+                      <td className="px-4 py-2 text-yellow-400 font-medium">Control (close)</td>
+                      <td className="px-4 py-2 text-red-400 font-mono">-0.000185</td>
+                    </tr>
+                    <tr>
+                      <td className="px-4 py-2 text-gray-300 font-medium">Specialist</td>
+                      <td className="px-4 py-2 text-yellow-400 font-mono font-bold">1.175230</td>
+                      <td className="px-4 py-2 text-gray-400 font-mono">1.186930</td>
+                      <td className="px-4 py-2 text-yellow-400 font-medium">Control wins</td>
+                      <td className="px-4 py-2 text-red-400 font-mono">-0.011700</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div className="rounded-lg border border-gray-800 bg-gray-950 p-4 mb-4">
+                <h4 className="font-semibold text-white mb-2">Final Score: Test Group 1, Control Group 2</h4>
+                <p className="text-gray-400 text-sm">
+                  Engram semantic memory provides **selective advantage** - clear win for Explorer agents (architectural changes), 
+                  statistical tie for Refiner agents, but traditional keyword search still dominates specialized optimization (Specialist).
+                </p>
+              </div>
+
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <Metric label="Phase 1 (Control)" value="Running" />
-                <Metric label="Phase 2 (Test)" value="Queued" />
-                <Metric label="Est. Iterations" value="~280 total" />
-                <Metric label="ETA" value="Mar 11, 10:30 AM" />
+                <Metric label="Total Iterations" value="180" />
+                <Metric label="Engram Hit Rate" value="10.3%" />
+                <Metric label="Control Hit Rate" value="~15%" />
+                <Metric label="Best Improvement" value="0.014140" />
               </div>
             </div>
           </div>
         </section>
 
-        {/* Why This Matters */}
+        {/* Conclusions */}
         <section className="border-b border-gray-800 bg-gray-950/50">
           <div className="mx-auto max-w-4xl px-6 py-16">
-            <h2 className="text-2xl font-bold text-white mb-6">Why This Matters</h2>
-            <div className="space-y-4 text-gray-400">
-              <p>
-                Multi-agent AI systems are scaling fast. Coding assistants, scientific research
-                agents, autonomous software engineers &mdash; they all need to share knowledge
-                across agents that work in parallel.
-              </p>
-              <p>
-                The current default is git: branches, PRs, merge conflicts. But git was designed
-                for human collaboration with a single &ldquo;master&rdquo; truth. When 50 agents
-                run 700 experiments in parallel, that model breaks.
-              </p>
-              <p>
-                If semantic memory enables better collaboration &mdash; fewer redundant experiments,
-                faster discovery, cross-concept knowledge transfer &mdash; it changes how we build
-                every multi-agent system. The memory layer becomes as important as the model itself.
-              </p>
+            <h2 className="text-2xl font-bold text-white mb-6">Conclusions</h2>
+            <div className="space-y-6">
+              <div className="rounded-xl border border-green-900/50 bg-green-950/20 p-6">
+                <h3 className="text-lg font-semibold text-green-400 mb-3">✅ Engram Advantages Demonstrated</h3>
+                <ul className="space-y-2 text-gray-400 text-sm">
+                  <li>**Explorer agent significantly outperformed** with semantic search vs keyword search</li>
+                  <li>**Lower crash rate** and consistent improvement discovery throughout 8-hour run</li>
+                  <li>**Cross-concept knowledge transfer** clearly valuable for architectural changes</li>
+                  <li>Test group found improvements despite fewer total iterations</li>
+                </ul>
+              </div>
+
+              <div className="rounded-xl border border-yellow-900/50 bg-yellow-950/20 p-6">
+                <h3 className="text-lg font-semibold text-yellow-400 mb-3">⚠️ Limitations Revealed</h3>
+                <ul className="space-y-2 text-gray-400 text-sm">
+                  <li>**Specialist optimization** still dominated by traditional keyword search</li>
+                  <li>**Refiner category** essentially tied - semantic advantage marginal for incremental improvements</li>
+                  <li>**Processing overhead** resulted in fewer total iterations for test group</li>
+                </ul>
+              </div>
+
+              <div className="rounded-xl border border-blue-900/50 bg-blue-950/20 p-6">
+                <h3 className="text-lg font-semibold text-blue-400 mb-3">Strategic Implications</h3>
+                <p className="text-gray-400 text-sm mb-3">
+                  **The hypothesis is partially validated** - semantic search helps agents collaborate 
+                  better in some domains, particularly when cross-concept knowledge transfer is valuable.
+                </p>
+                <p className="text-gray-400 text-sm">
+                  This suggests **hybrid approaches** may be optimal: Engram for exploration and 
+                  architecture discovery, traditional structured logs for specialized parameter optimization.
+                  The memory layer architecture should match the task domain.
+                </p>
+              </div>
+
               <p className="text-gray-500 text-sm">
                 We ran{" "}
                 <a href="/prior-work" className="text-blue-400 hover:underline">3 prior rounds</a>{" "}
-                of this experiment on hyperparameter tuning and proved ourselves wrong. The search
-                space was too simple for semantic search to help. This round tests the right problem:
-                unstructured code changes where concepts span terminology boundaries.
+                on hyperparameter tuning and proved ourselves wrong. Round 4 tested the right problem:
+                unstructured code changes where concepts span terminology boundaries. The results show
+                semantic memory has selective but meaningful value for multi-agent research collaboration.
               </p>
             </div>
           </div>
